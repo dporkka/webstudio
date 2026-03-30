@@ -48,16 +48,16 @@
     "zod": "^3.24.2"
   },
   "devDependencies": {
-    "@cloudflare/vite-plugin": "^1.1.0",
+    "@cloudflare/vite-plugin": "^1.6.0",
     "@netlify/vite-plugin-react-router": "^1.0.1",
     "@react-router/dev": "^7.5.3",
     "@react-router/fs-routes": "^7.5.3",
     "@remix-run/cloudflare": "^2.16.5",
     "@remix-run/cloudflare-pages": "^2.16.5",
     "@remix-run/dev": "^2.16.5",
-    "@remix-run/node": "^2.16.5",
-    "@remix-run/react": "^2.16.5",
-    "@remix-run/server-runtime": "^2.16.5",
+    "@remix-run/node": "^2.17.4",
+    "@remix-run/react": "^2.17.4",
+    "@remix-run/server-runtime": "^2.17.4",
     "@types/react": "^18.2.70",
     "@types/react-dom": "^18.2.25",
     "@types/yargs": "^17.0.33",
@@ -74,17 +74,17 @@
     "@webstudio-is/sdk-components-react-remix": "workspace:*",
     "@webstudio-is/sdk-components-react-router": "workspace:*",
     "@webstudio-is/tsconfig": "workspace:*",
-    "h3": "^1.15.1",
-    "ipx": "^3.0.3",
+    "h3": "^1.15.9",
+    "ipx": "^3.1.1",
     "isbot": "^5.1.25",
     "prettier": "3.5.3",
     "react": "18.3.0-canary-14898b6a9-20240318",
     "react-dom": "18.3.0-canary-14898b6a9-20240318",
-    "react-router": "^7.5.3",
+    "react-router": "^7.12.0",
     "ts-expect": "^1.3.0",
     "vike": "^0.4.229",
-    "vite": "^6.3.4",
+    "vite": "^6.4.1",
     "vitest": "^3.1.2",
-    "wrangler": "^3.63.2"
+    "wrangler": "^3.114.17"
   }
 }

@@ -52,7 +52,7 @@
     "@remix-run/node": "^2.16.5",
     "@remix-run/react": "^2.16.5",
     "@remix-run/serve": "^2.16.5",
-    "@remix-run/server-runtime": "^2.16.5",
+    "@remix-run/server-runtime": "^2.17.5",
     "@trpc/client": "^10.45.2",
     "@trpc/server": "^10.45.2",
     "@tsndr/cloudflare-worker-jwt": "^2.5.3",
@@ -140,8 +140,8 @@
     "react-test-renderer": "18.3.0-canary-14898b6a9-20240318",
     "type-fest": "^4.37.0",
     "typescript": "5.8.2",
-    "vite": "^6.3.4",
-    "vitest": "^3.1.2"
+    "vite": "^6.4.2",
+    "vitest": "^3.2.6"
   },
   "sideEffects": false,
   "license": "AGPL-3.0-or-later"
